@@ -80,3 +80,17 @@ Potential directions for further development include:
 Master's Student – Intelligent Transport Systems  
 Faculty of Transport and Traffic Sciences  
 University of Zagreb
+
+## Screenshots
+
+### Traffic Network Overview
+
+The PTV Vissim simulation model representing the road network in Zaprešić, Croatia.
+
+![Network Overview](Screenshots/network-overview.png)
+
+### 3D Traffic Simulation
+
+A 3D visualization of a signalized intersection within the simulation environment.
+
+![Signalized Intersection](Screenshots/signalized-intersection-3d.png)
