@@ -87,10 +87,10 @@ University of Zagreb
 
 The PTV Vissim simulation model representing the road network in Zaprešić, Croatia.
 
-![Network Overview](Screenshots/network-overview.png)
+![Network Overview](network-overview.png)
 
 ### 3D Traffic Simulation
 
 A 3D visualization of a signalized intersection within the simulation environment.
 
-![Signalized Intersection](Screenshots/signalized-intersection-3d.png)
+![Signalized Intersection](signalized-intersection-3d.png)
